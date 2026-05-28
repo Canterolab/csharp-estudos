@@ -1,0 +1,18 @@
+# Build outputs
+bin/
+obj/
+*.user
+
+# Configurações locais (evita expor connection strings)
+*.env
+appsettings.local.json
+connection-string.txt
+
+# VS Code / Visual Studio
+.vscode/
+.vs/
+*.suo
+
+# NuGet
+*.nupkg
+packages/
