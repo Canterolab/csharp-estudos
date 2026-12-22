@@ -13,7 +13,9 @@ Estudos de C# para quem vem do SQL Server: dos fundamentos ao acesso a banco com
 | [05-desafios-linx](05-desafios-linx) | Desafio de relatório de vendas por produto (em aberto) |
 | [referencias](referencias) | Analogias entre SQL e C# |
 
-**Próximos temas:** herança e interfaces, async/await, generics, ADO.NET e Entity Framework.
+Estudos em pausa: meu foco agora é IA e dados.
+
+**Temas para a retomada:** herança e interfaces, async/await, generics, ADO.NET e Entity Framework.
 
 ## De SQL para C#
 
